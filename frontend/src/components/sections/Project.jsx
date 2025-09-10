@@ -62,7 +62,7 @@ export const Project = () => {
       icon: <SiFastapi />,
       color: "text-white",
       hoverColor: "hover:text-green-600",
-      hoverGlow: "hover:[filter:drop-shadow(0_0_5px_green)_drop-shadow(0_0_10px_green)_drop-shadow(0_0_15px_green)]",
+     glow: "hover:[filter:drop-shadow(0_0_5px_green)_drop-shadow(0_0_10px_green)_drop-shadow(0_0_15px_green)]",
     },
   };
 
@@ -127,7 +127,7 @@ export const Project = () => {
           <RevealOnScroll>
             <Link
               to="*"
-              target="_blank"
+              target="_self"
               rel="noopener noreferrer"
               className=" group inline-block cursor-none bg-transparent hover:bg-green-500/100 hover:[filter:drop-shadow(0_0_5px_green)_drop-shadow(0_0_10px_green)_drop-shadow(0_0_15px_green)] border border-green-500/100  hover:text-black px-8 py-4 text-lg font-semibold rounded-xl  hover:border-green-200   hover:border hover:border-green-500/100  hover:scale-105 hover:-translate-y-1 m-10 transition-all duration-500 "
             >
@@ -135,7 +135,7 @@ export const Project = () => {
             </Link>
             <Link
               to="*"
-              target="_blank"
+              target="_self"
               rel="noopener noreferrer"
               className=" group inline-block cursor-none hover:bg-transparent hover:text-green-200 px-8 py-4 text-lg font-semibold rounded-xl hover:border hover:border-green-200 hover:[filter:drop-shadow(0_0_5px_green)_drop-shadow(0_0_10px_green)_drop-shadow(0_0_15px_green)] bg-green-500 text-black hover:scale-105 hover:-translate-y-1 m-10 transition-all duration-500 "
             >
