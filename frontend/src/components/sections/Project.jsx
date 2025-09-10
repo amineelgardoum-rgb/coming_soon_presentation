@@ -1,7 +1,7 @@
 import { FaPython, FaDocker, FaAws} from "react-icons/fa";
 import MatrixBackground from "../MatrixBackground";
 import { FaCloud } from "react-icons/fa";
-import {SiApacheairflow} from "react-icons/si"
+import {SiApacheairflow,SiFastapi} from "react-icons/si"
 import { RevealOnScroll } from "../RevealOnScroll";
 import { CustomCursor } from "../CustomCursor";
 import { Footer } from "./Footer";
@@ -19,7 +19,8 @@ export const Project = () => {
       "AWS_(S3_Bucket)",
       "Docker",
       "Python",
-      "AWS"
+      "AWS",
+      "FASTAPI"
     ],
     link: "#",
     video_link:"#",
@@ -56,7 +57,13 @@ export const Project = () => {
       color:"text-white",
       hoverColor:"hover:text-orange-500",
       glow:"hover:[filter:drop-shadow(0_0_5px_orange)_drop-shadow(0_0_10px_orange)_drop-shadow(0_0_15px_orange)]"
-    }
+    },
+    fastapi: {
+      icon: <SiFastapi />,
+      color: "text-white",
+      hoverColor: "hover:text-green-600",
+      hoverGlow: "hover:[filter:drop-shadow(0_0_5px_green)_drop-shadow(0_0_10px_green)_drop-shadow(0_0_15px_green)]",
+    },
   };
 
   const getSkillInfo = (skill) =>
